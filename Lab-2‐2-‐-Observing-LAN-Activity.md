@@ -14,8 +14,14 @@ Screen Capture 4.
 
 
 Consider:
+What is a MAC address and what are its components?
+- A MAC address is a unique identifier assigned to a network interface controller (NIC) for use as a network address in communications within a network segment.
 
-    What is a MAC address and what are its components?
-    How to get a MAC address.
-    What is Wireshark and how to use it. 
-    How to find a protocol in Whireshark.
+How to get a MAC address.
+- Type `getmac` in CMD
+
+What is Wireshark and how to use it. 
+- Wireshark is a packet capturing program. Here is a good YouTube playlist on how to use it https://www.youtube.com/watch?v=OU-A2EmVrKQ&list=PLW8bTPfXNGdC5Co0VnBK1yVzAwSSphzpJ&index=1
+
+How to find a protocol in Whireshark.
+- You search in the search bar. 
