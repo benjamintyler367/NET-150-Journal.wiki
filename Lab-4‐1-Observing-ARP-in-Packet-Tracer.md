@@ -1,0 +1,1 @@
+In this lab we made a basic network then filled out a mac address table. A command I used that was useful was `show mac-address-table` and `ping`. I did not run into any issues in this lab. 
