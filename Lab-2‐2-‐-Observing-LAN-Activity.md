@@ -1,3 +1,6 @@
+Tech Journal:
+In this lab we captured a ping to a default gateway, we took this and observed it in wire shark. It was a ICMP ping packet. then we did this again with an address outside of the LAN. Some commands that were useful were `getmac` and `ping`. I do not remember having any problems in this lab. 
+
 Screen Capture 1
 ![image](https://github.com/benjamintyler367/NET-150-Journal/assets/143431874/8d10b5f1-b9aa-4c8a-94de-993cca3b9b88)
 
@@ -15,7 +18,7 @@ Screen Capture 4.
 
 Consider:
 What is a MAC address and what are its components?
-- A MAC address is a unique identifier assigned to a network interface controller (NIC) for use as a network address in communications within a network segment.
+- A MAC address is a one of a kind number that is assigned to a network interface controller (NIC) for use as a network address in communications in a network.
 
 How to get a MAC address.
 - Type `getmac` in CMD
