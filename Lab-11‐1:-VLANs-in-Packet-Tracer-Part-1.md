@@ -1,0 +1,4 @@
+Add Tech Journal Link:
+    Entry for creating VLANs on a switch
+    Entry for configuring an interface as an Access port
+    Entry for configuring an interface as a Trunk port
