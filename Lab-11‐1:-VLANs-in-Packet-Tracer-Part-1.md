@@ -1,6 +1,6 @@
 Add Tech Journal Link:
 
-    Entry for creating VLANs on a switch
+Entry for creating VLANs on a switch
 
 - Open packet tracer 
 
@@ -11,5 +11,10 @@ Add Tech Journal Link:
 - create a new vlan 
 
 
-    Entry for configuring an interface as an Access port
-    Entry for configuring an interface as a Trunk port
+Entry for configuring an interface as an Access port
+
+You select access from the drop down menu in the interface config. 
+
+Entry for configuring an interface as a Trunk port
+
+You select trunk from the drop down menu in the interface config. 
