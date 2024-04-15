@@ -39,3 +39,42 @@ Step 3: Configure wireless access and security.
 ● Scroll to the bottom of the page and click Save Settings.
 
 
+Configure a Wireless Client
+
+Step 1: Configure Laptop1 for wireless connectivity.
+
+Because SSID broadcast is disabled, you must manually configure Laptop1 with the correct SSID and passphrase to establish a connection with the router.
+
+● Click Laptop1 > Desktop > PC Wireless.
+
+● Click the Profiles tab.
+
+● Click New.
+
+● Name the new profile Wireless Access.
+
+● On the next screen, click Advanced Setup. Leave on Infrastructure Mode
+
+o Then manually enter the SSID of your network on Wireless Network Name. Click Next.
+
+● Choose Obtain network settings automatically (DHCP) as the network settings, and then click Next.
+
+● On Wireless Security, choose WPA2-Personal as the method of encryption and click Next.
+
+● Enter the passphrase and click Next.
+
+● Click Save and then click Connect to Network.
+
+Step 2: Verify Laptop1 wireless connectivity and IP addressing configuration.
+
+● The Signal Strength and Link Quality indicators should show that you have a strong signal.
+
+
+Connect to Wired Router and Web Server
+
+Step 1: Configure the Wired Router with the correct IP addresses per the Table
+
+● Connect the Wired Router to the Wireless Router using a crossover cable and correct ports
+
+● Connect the Wired Router to the Web Server using a crossover cable and the correct ports.
+
