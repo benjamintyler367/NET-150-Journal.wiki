@@ -78,3 +78,6 @@ Step 1: Configure the Wired Router with the correct IP addresses per the Table
 
 ● Connect the Wired Router to the Web Server using a crossover cable and the correct ports.
 
+
+
+I did not have any major issues with this lab that couldn't be solved with common scene. 
